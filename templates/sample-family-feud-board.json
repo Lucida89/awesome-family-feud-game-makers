@@ -1,0 +1,108 @@
+{
+  "id": "open-source-starter-2027",
+  "title": "All-Occasion Survey Showdown (Open Template)",
+  "edition": "us_feud",
+  "themeSkin": "classic",
+  "teamNames": ["Team Blue", "Team Gold"],
+  "rounds": [
+    {
+      "id": "round-1",
+      "question": "Name something people always check before leaving the house",
+      "multiplier": 1,
+      "answers": [
+        { "text": "Phone", "points": 36, "revealed": false },
+        { "text": "Keys", "points": 28, "revealed": false },
+        { "text": "Wallet", "points": 18, "revealed": false },
+        { "text": "Weather", "points": 8, "revealed": false },
+        { "text": "Stove or Lights", "points": 6, "revealed": false },
+        { "text": "Hair or Mirror", "points": 4, "revealed": false }
+      ]
+    },
+    {
+      "id": "round-2",
+      "question": "Name an excuse people give for being late to a video call",
+      "multiplier": 1,
+      "answers": [
+        { "text": "Internet Issues", "points": 34, "revealed": false },
+        { "text": "Previous Meeting Ran Over", "points": 27, "revealed": false },
+        { "text": "Audio or Mic Glitched", "points": 16, "revealed": false },
+        { "text": "Calendar Alert Missed", "points": 11, "revealed": false },
+        { "text": "Coffee Run", "points": 7, "revealed": false },
+        { "text": "Updating Software", "points": 5, "revealed": false }
+      ]
+    },
+    {
+      "id": "round-3",
+      "question": "Name a school subject students wish had no homework",
+      "multiplier": 2,
+      "answers": [
+        { "text": "Math", "points": 39, "revealed": false },
+        { "text": "History", "points": 19, "revealed": false },
+        { "text": "Science", "points": 16, "revealed": false },
+        { "text": "English Essays", "points": 14, "revealed": false },
+        { "text": "Foreign Language", "points": 7, "revealed": false },
+        { "text": "Reading Logs", "points": 5, "revealed": false }
+      ]
+    },
+    {
+      "id": "round-4",
+      "question": "Name something you might forget to bring to a family potluck",
+      "multiplier": 3,
+      "answers": [
+        { "text": "Serving Spoon", "points": 31, "revealed": false },
+        { "text": "Napkins or Plates", "points": 24, "revealed": false },
+        { "text": "Ice", "points": 18, "revealed": false },
+        { "text": "Drinks", "points": 13, "revealed": false },
+        { "text": "Dessert", "points": 9, "revealed": false },
+        { "text": "Extra Chairs", "points": 5, "revealed": false }
+      ]
+    }
+  ],
+  "fastMoneyPrompts": [
+    {
+      "id": "fm-1",
+      "question": "Name a drink people order in the morning",
+      "sampleAnswers": [
+        { "text": "Coffee", "points": 52 },
+        { "text": "Orange Juice", "points": 24 },
+        { "text": "Tea", "points": 16 }
+      ]
+    },
+    {
+      "id": "fm-2",
+      "question": "Name something you find in a car glovebox",
+      "sampleAnswers": [
+        { "text": "Registration / Insurance", "points": 44 },
+        { "text": "Napkins", "points": 26 },
+        { "text": "Owner's Manual", "points": 18 }
+      ]
+    },
+    {
+      "id": "fm-3",
+      "question": "Name a topping people put on pizza",
+      "sampleAnswers": [
+        { "text": "Pepperoni", "points": 48 },
+        { "text": "Extra Cheese", "points": 22 },
+        { "text": "Mushrooms", "points": 15 }
+      ]
+    },
+    {
+      "id": "fm-4",
+      "question": "Name an item people pack for a weekend trip",
+      "sampleAnswers": [
+        { "text": "Toothbrush", "points": 38 },
+        { "text": "Phone Charger", "points": 31 },
+        { "text": "Extra Clothes", "points": 21 }
+      ]
+    },
+    {
+      "id": "fm-5",
+      "question": "Name a classic board game",
+      "sampleAnswers": [
+        { "text": "Monopoly", "points": 46 },
+        { "text": "Scrabble", "points": 22 },
+        { "text": "Chess", "points": 17 }
+      ]
+    }
+  ]
+}
